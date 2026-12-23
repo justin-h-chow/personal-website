@@ -9,6 +9,7 @@ tags:
 description: Catching up with contemporary understanding of marriage
 ---
 ![What is Marriage For Part 1 Banner](@/assets/images/what-is-marriage-for-part1.jpeg)
+*==Coauthor: Joanna Lapucha==*
 ## What is Marriage For? Part 1
 ### Before We Begin
 This will be a two-part article about marriage. Part 1 will catch us up to the contemporary understanding of marriage as we understand it today, with a focus on secular romance. Part 2 will discuss what the Catholic Church and scriptural tradition has to say on the subject. Throughout our article, we strive to keep our tone neutral and mostly informative. Commentary has been reserved towards the end of each part of our article.
