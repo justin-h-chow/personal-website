@@ -9,7 +9,7 @@ tags:
 description: Examining what the Church says about marriage
 ---
 ![What is Marriage For Part 2 Banner](@/assets/images/what-is-marriage-for-part2.jpg)
-*==Coauthor: Joanna Lapucha==*
+**Co-author: Joanna Lapucha**
 ## What is Marriage For? Part 2
 ### Why Did We Need to Know That?
 In Part 1 of our discussion, we caught up to the contemporary understanding of marriage. While the more fervently religious among us may believe differently, it would be negligent to have a discussion without a reasonable understanding of how the prevailing culture considers this subject. Consider that the Catholic Church celebrates approximately 5% of all weddings in the USA every year. This number has fallen about 75% in the last 50 years, despite the population of Catholics in the US rising from 47.8 million to 68 million in the same period.
