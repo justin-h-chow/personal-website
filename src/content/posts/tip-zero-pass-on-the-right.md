@@ -2,7 +2,7 @@
 author: Justin Chow
 pubDatetime: 2026-04-30
 title: Tip Zero. Pass on the Right.
-featured: true
+featured: false
 ogImage: "@/assets/images/tip-zero-pass-on-the-right-og.png"
 tags:
   - release
